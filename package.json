@@ -7,9 +7,9 @@
   "name": "monorepo",
   "version": "1.0.0",
   "scripts": {
-    "build": "lerna run build",
-    "dev": "lerna run dev",
-    "start": "lerna run start",
+    "build": "node init && lerna run build",
+    "dev": "node init && lerna run dev",
+    "start": "node init && lerna run start",
     "lint": "lerna run lint"
   },
   "devDependencies": {
